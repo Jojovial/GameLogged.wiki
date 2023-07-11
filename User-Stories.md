@@ -52,7 +52,7 @@
 * -There should be a “Delete” option that when clicked, should ask me if I am sure if  i want to delete this entry
 * -On entry deletion it should redirect me back to my profile
 
-##Reviews:
+## Reviews:
 * -As a user, I should be able to make my own reviews on my entries 
 * -As a user I should be able to select reviews based on 1-5 star rating system
 * -As a user I should be able to leave a review comment so others can see how I felt about the game
