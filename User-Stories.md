@@ -72,6 +72,8 @@
 
 ## As a user, there should be able to see Memory Card section shown:
 * -This is a personal log of what is added and what changes throughout your profile based on game entries 
+* -I should be able to create, edit and delete my own logs based on my entries manually 
+
 
 ## As a user,  the main thing I should see on my profile is a section where I can see my status on overall entries, details showing those statuses as data, and trends showing a graph/chart of the common type of games I play/played 
 * -These should all be in clickable tabs up top
