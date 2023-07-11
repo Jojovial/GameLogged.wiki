@@ -52,6 +52,13 @@
 * -There should be a “Delete” option that when clicked, should ask me if I am sure if  i want to delete this entry
 * -On entry deletion it should redirect me back to my profile
 
+##Reviews:
+* -As a user, I should be able to make my own reviews on my entries 
+* -As a user I should be able to select reviews based on 1-5 star rating system
+* -As a user I should be able to leave a review comment so others can see how I felt about the game
+* -As a user I should be able to edit and delete my own reviews
+* -As a user I should be able to view my reviews based on games but as well as all of my reviews
+
 ## As a user I should be able to search my current games within my backlog
 * -I should also be able to filter them based on status, rating
 * -I should be able to have reviews for the games
