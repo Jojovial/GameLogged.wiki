@@ -1,4 +1,10 @@
 
+# Account Management
+* Signup: Users can create a new account
+* Login: Users can access their account
+* Logout: Users can log out to secure their data
+
+
 # Video Game Backlog Entries
 * -Create: Users can post video game entries
 * -Read: Users can view their created entries 
