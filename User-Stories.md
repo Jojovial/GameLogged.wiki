@@ -38,7 +38,7 @@
 * -I should be able to check off a “Wishlist” checkbox that when checked adds the game to a wishlist as well as to my backlog.	
 
 ## Viewing video game backlog entries:
-	* -As a logged in/logged out user, I should be able to view my own and other user’s profile pages that show our gaming backlogs
+* -As a logged in/logged out user, I should be able to view my own and other user’s profile pages that show our gaming backlogs
 
 ## Editing video game backlog entries:
 * -I should only be allowed to edit entries if I am a logged in and authorized user and it should only be for my account
