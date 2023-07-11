@@ -1,4 +1,4 @@
-# ## User Stories:
+# Auth-Me
 ## Signup:
 * -As an unregistered/unauthorized user I want to be able to sign up for the website with a sign-upform
 * -/sign-up page:
@@ -28,6 +28,9 @@
 	
 
 
+
+  
+# User Stories:
 ## Video Games BackLog:
 * -Create a game entry to log as a logged in user:
 * -I should be able to press a button on my profile page/navigation bar that allows me to add a new game entry
