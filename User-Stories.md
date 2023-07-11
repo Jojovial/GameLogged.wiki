@@ -1,9 +1,9 @@
 # ## User Stories:
 ## Signup:
 * -As an unregistered/unauthorized user I want to be able to sign up for the website with a sign-upform
-* 	-/sign-up page:
-* 		-I would like to be able to enter my email, username and password 
-* 		-I would like the website to log me in upon successful completion of the form
+* -/sign-up page:
+* -I would like to be able to enter my email, username and password 
+* -I would like the website to log me in upon successful completion of the form
 * -When I enter invalid data on sign-up form:
 * -I would like the website to inform me on validations to pass in order to sign-up
 * -When validations fails, data is still within input fields to try again
