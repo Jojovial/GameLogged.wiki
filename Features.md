@@ -10,12 +10,6 @@
 * -Read: Users can view their created entries 
 * -Update: Users can make changes to their entries
 * -Delete: Users can delete any entries they’ve created 
-	
-# Reviews:
-* -Create: Users can create reviews per game, through a star system
-* -Read: Users can see reviews created for games
-* -Update: Users can update their reviews
-* -Delete: User can delete their reviews
 
 # Memory Card:
 * -Create: Users can post log info about their newly created entries 
